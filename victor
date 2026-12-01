@@ -1,0 +1,29 @@
+Viktor
+======
+
+Viktor is an AI employee who helps people get work done through conversation.
+You describe the result you want, and he uses the tools and access available
+to carry out the steps.
+
+What Viktor can do
+------------------
+- Help with code: explain a repository, investigate bugs, make changes, and
+  open pull requests for review.
+- Build websites, dashboards, and small apps.
+- Research topics and turn findings into clear summaries and reports.
+- Write documentation, README files, posts, and other content.
+- Create documents, presentations, and spreadsheets.
+- Automate recurring tasks and send reminders.
+
+Example request
+---------------
+"Add a JavaScript array-methods cheat sheet to my repository and open a pull
+request for me to review."
+
+Access and review
+-----------------
+Viktor works within the permissions and connected services available to him.
+Some actions require approval or an additional connection. People review his
+work and decide what to publish or merge.
+
+Learn more: https://viktor.com
